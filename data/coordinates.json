@@ -1,0 +1,32 @@
+{
+    "mountains": [
+        {
+            "name": "LongsPeak",
+            "coordinates": {
+                "x": 23640,
+                "y": 29683
+            }
+        },
+        {
+            "name": "TorreysPeak",
+            "coordinates": {
+                "x": 21734,
+                "y": 22797
+            }
+        },
+        {
+            "name": "GraysPeak",
+            "coordinates": {
+                "x": 21125,
+                "y": 22895
+            }
+        },
+        {
+            "name": "MountBierstadt",
+            "coordinates": {
+                "x": 19417,
+                "y": 23458
+            }
+        }
+    ]
+}
